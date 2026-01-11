@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SkyCast - Live City Weather</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" href="images/clouds.png" type="image/x-icon">
+</head>
+
+<body>
+
+    <div class="title">
+            <h1>Weather Forcast</h1>
+        </div>
+
+    <!-- MAIN CARD -->
+    <div class="card">
+
+        <!-- SEARCH BOX -->
+        <div class="search">
+            <input type="text" spellcheck="false" placeholder="enter city name">
+            <button><img src="images/search.png"></button>
+        </div>
+
+        <!-- ERROR BOX -->
+        <div class="error">
+            <p>Invalid city name</p>
+        </div>
+
+        <!-- MAIN WEAHTER TAB -->
+        <div class="weather">
+            <img src="images/clouds.png" class="weather-icon">
+            <h1 class="tempt"></h1>
+            <h2 class="city"></h2>
+
+            <!-- WEATHER DETAILS -->
+            <div class="weather-details">
+
+                <!-- HUMIDITY DETAILS -->
+                <div class="w-details">
+                    <img src="images/humidity.png" class="img">
+                    <div class="para">
+                        <p class="para1 humidity"></p>
+                        <p class="para2">humidity</p>
+                    </div>
+                </div>
+
+                <!-- WIND SPEED DETAILS -->
+                <div class="w-details">
+                    <img src="images/wind.png" class="img">
+                    <div class="para">
+                        <p class="para1 wind"></p>
+                        <p class="para2">wind speed</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
